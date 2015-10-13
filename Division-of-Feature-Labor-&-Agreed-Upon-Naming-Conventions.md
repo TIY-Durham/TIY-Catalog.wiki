@@ -7,24 +7,24 @@
    * [ ] `listing--store-other-items`
 
 * [ ] `feature--listing-overview`
-      * [ ] `feature--listing-options`
-      * [ ] `feature--add-to-cart`
-      * [ ] `feature--ask-question`
+      * [ ] `listing--listing-options`
+      * [ ] `listing--add-to-cart`
+      * [ ] `listing--ask-question`
 
 
 ## Air Drummers (Karlo, Terry, J.R.):
 
 #### Listing Page:
-* [ ] `feature--body-grid-layout`
-  * [ ] `feature--favorite-box`
-  * [ ] `feature--image-slider`
-  * [ ] `feature--image-thumbnails`
-  * [ ] `feature--images-modal` (zooming in on image = modal overlay)
+* [ ] `listing--body-grid-layout`
+  * [ ] `listing--favorite-box`
+  * [ ] `listing--image-slider`
+  * [ ] `listing--image-thumbnails`
+  * [ ] `listing--images-modal` (zooming in on image = modal overlay)
 
-  * [ ] `feature--store-front`
-       * [ ] `feature--grid-layout`
-       * [ ] `feature--listing-widget`
-       * [ ] `feature--listing-hover`
+  * [ ] `listing--store-front`
+       * [ ] `listing--grid-layout`
+       * [ ] `listing--listing-widget`
+       * [ ] `listing--listing-hover`
 
 
 ## CamilLa’Sh’ay (Camille, Shay, Lacey):
@@ -34,13 +34,13 @@
 ## Night Train (David, Jeremy, Rosa):
 
 #### Listing Page:
-  * [ ] `feature--item-tabs`
-      * [ ] `feature--item-details-panel`
-      * [ ] `feature--rating-panel`
+  * [ ] `listing--item-tabs`
+      * [ ] `listing--item-details-panel`
+      * [ ] `listing--rating-panel`
          feature--rating-review
-      * [ ] `feature--shipping-policy-panel`
+      * [ ] `listing--shipping-policy-panel`
 
-  * [ ] `feature--social-share`
+  * [ ] `listing--social-share`
     * includes:
       * Favorite button
       * Add to button
