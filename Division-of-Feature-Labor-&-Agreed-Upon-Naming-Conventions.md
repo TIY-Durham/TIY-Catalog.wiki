@@ -58,4 +58,4 @@
 
 ## Branch/Feature Naming Conventions:
 
-** (pagename)--(featurename) (please keep _featurename_ between 2 - 5 words) **
+**(pagename)--(featurename)** (please keep _featurename_ between 2 - 5 words)
