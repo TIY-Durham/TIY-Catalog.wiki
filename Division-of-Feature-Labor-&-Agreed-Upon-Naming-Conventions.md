@@ -37,7 +37,7 @@
   * [ ] `feature--item-tabs`
       * [ ] `feature--item-details-panel`
       * [ ] `feature--rating-panel`
-        * [ ] feature--rating-review
+         feature--rating-review
       * [ ] `feature--shipping-policy-panel`
 
   * [ ] `feature--social-share`
