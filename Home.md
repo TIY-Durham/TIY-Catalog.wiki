@@ -53,10 +53,10 @@
 Grid- 1/4 & 3/4 page
 * [ ] `feature--side-bar` (1/4 of grid)
   * [ ] `feature--list-sub-categories` (related to breadcrumb nav)
-  * [ ] `feature--filters` -- J.R. Worley
+  * [ ] `feature--filters`
 * [ ] `feature--catalog` (3/4 of grid)
   * [ ] `feature--3-column-grid` 
-  * [ ] `feature--item-box` Jon - https://github.com/TIY-Durham/TIY-Catalog/issues/2
-  * [ ] `feature--image-hover` Terry
-* [ ] `feature--page-count` --Rosa
+  * [ ] `feature--item-box` #2
+  * [ ] `feature--image-hover`
+* [ ] `feature--page-count`
 
