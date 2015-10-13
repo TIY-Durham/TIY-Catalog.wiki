@@ -40,7 +40,7 @@
         * [ ] feature--rating-review
       * [ ] `feature--shipping-policy-panel`
 
- * [ ] `feature--social-share`
+  * [ ] `feature--social-share`
     * includes:
       * Favorite button
       * Add to button
