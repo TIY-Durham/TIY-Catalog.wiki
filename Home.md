@@ -5,8 +5,14 @@
 * [ ] `feature--header`
   * [ ] `feature--four-columns-grid`
   * [ ] `feature--item-box`
-     * [ ] `feature--item-box-hover`
+     * angular: listing- title, image, prices, etc.
+   * [ ] `feature--item-box-hover`
+        * 'see similar items' hover
+        * fix list item hover target
+        * tool tip detail hover
   * [ ] `feature--show-more`
+     * throbber/animation
+     * button
 
 ### Listing Page
 * [ ] `feature--header`
