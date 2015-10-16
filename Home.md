@@ -2,17 +2,17 @@
 
 ### Trending Page
 
-* [ ] `feature/trending-header`
-  * [ ] `feature/trending-four-columns-grid`
-  * [ ] `feature/trending-item-box`
-     * angular: listing- title, image, prices, etc.
+* [X] `feature/trending-header`
+  * [X] `feature/trending-four-columns-grid`
+  * [X] `feature/trending-item-box`
+     * [ ] angular: listing- title, image, prices, etc.
    * [ ] `feature/trending-item-box-hover`
-        * 'see similar items' hover
-        * fix list item hover target
-        * tool tip detail hover
+       * [ ] 'see similar items' hover
+       * [ ] fix list item hover target
+       * [ ] tool tip detail hover
   * [ ] `feature/trending-show-more`
-     * throbber/animation
-     * button
+     * [ ] throbber/animation
+     * [ ] button
 
 ### Listing Page
 * [ ] `feature/listing-header`
