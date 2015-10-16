@@ -37,7 +37,7 @@
   * [ ] `feature/listing-item-tabs`
       * [ ] `feature/listing-details-panel`
       * [ ] `feature/listing-rating-panel`
-      * [ ] `feature/listing-shipping-panel`
+      * [ ] `feature/listing-shipping-policy-panel`
 
   * [ ] `feature/listing-social-share`
     * includes:
