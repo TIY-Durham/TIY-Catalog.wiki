@@ -1,30 +1,30 @@
 ## Risky Business (Jazz, Eric, Kristine, Jon):
 
 #### Listing Page:
-* [ ] `listing--header`
-   * [ ] `listing--store-profile`
-   * [ ] `listing--favorite-button`
-   * [ ] `listing--store-other-items`
+* [ ] `feature/listing-header`
+   * [ ] `feature/listing-store-profile`
+   * [ ] `feature/listing-favorite-button`
+   * [ ] `feature/listing-store-other-items`
 
-* [ ] `feature--listing-overview`
-      * [ ] `listing--listing-options`
-      * [ ] `listing--add-to-cart`
-      * [ ] `listing--ask-question`
+* [ ] `feature/listing-overview`
+      * [ ] `feature/listing-options`
+      * [ ] `feature/listing-add-to-cart`
+      * [ ] `feature/listing-ask-question`
 
 
 ## Air Drummers (Karlo, Terry, J.R.):
 
 #### Listing Page:
-* [ ] `listing--body-grid-layout`
-  * [ ] `listing--favorite-box`
-  * [ ] `listing--image-slider`
-  * [ ] `listing--image-thumbnails`
-  * [ ] `listing--images-modal` (zooming in on image = modal overlay)
+* [ ] `feature/listing-body-grid-layout`
+  * [ ] `feature/listing-favorite-box`
+  * [ ] `feature/listing-image-slider`
+  * [ ] `feature/listing-image-thumbnails`
+  * [ ] `feature/listing-images-modal` (zooming in on image = modal overlay)
 
-  * [ ] `listing--store-front`
-       * [ ] `listing--grid-layout`
-       * [ ] `listing--listing-widget`
-       * [ ] `listing--listing-hover`
+  * [ ] `feature/listing-store-front`
+       * [ ] `feature/listing-grid-layout`
+       * [ ] `feature/listing-widget`
+       * [ ] `feature/listing-listing-hover`
 
 
 ## CamilLa’Sh’ay (Camille, Shay, Lacey):
@@ -34,13 +34,12 @@
 ## Night Train (David, Jeremy, Rosa):
 
 #### Listing Page:
-  * [ ] `listing--item-tabs`
-      * [ ] `listing--item-details-panel`
-      * [ ] `listing--rating-panel`
-         feature--rating-review
-      * [ ] `listing--shipping-policy-panel`
+  * [ ] `feature/listing-item-tabs`
+      * [ ] `feature/listing-details-panel`
+      * [ ] `feature/listing-rating-panel`
+      * [ ] `feature/listing-shipping-panel`
 
-  * [ ] `listing--social-share`
+  * [ ] `feature/listing-social-share`
     * includes:
       * Favorite button
       * Add to button
@@ -58,4 +57,4 @@
 
 ## Branch/Feature Naming Conventions:
 
-**(pagename)--(featurename)** (please keep _featurename_ between 2 - 5 words)
+**feature/(page-name)-(feature-name)** (please keep _featurename_ between 2 - 5 words)
